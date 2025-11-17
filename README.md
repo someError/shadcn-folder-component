@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://ui.shadcn.com" target="blank"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQysUHnXbD4Ub7q1nanqKmvxj3aGYllAb6iGg&s" width="120" alt="Nest Logo" /></a>
+  <a href="https://github.com/someError" target="blank"><img src="https://avatars.githubusercontent.com/u/39949254?v=4" style="border-radius: 100%!important;" width="120" alt="some error" /></a>
+</p>
 # shadcn-folder-component
 ### Works on top of an already configured original [SHADCN](https://ui.shadcn.com/docs/installation) setup
 Automatically transforms `shadcn/ui` components into a folder-based structure.
